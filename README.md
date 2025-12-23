@@ -1,8 +1,6 @@
-# GoF Design Patterns Demo - Task Manager
+# Task Manager
 
-A complete web application demonstrating three Gang of Four (GoF) Design Patterns using a Task Manager implementation.
-
-## 🎯 Design Patterns Implemented
+## Design Patterns Implemented
 
 ### 1. **Factory Method** (Creational)
 - **Location**: `patterns/factory.js`
